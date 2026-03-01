@@ -83,7 +83,7 @@ namespace Containers::Matrix
       vector<Vector> getRows();
 
       Vector getEigenvalues();
-      vector<Vector> getEigenvectors()
+      vector<Vector> getEigenvectors();
 
       static Matrix getTranspose(const Matrix &m);
       static Matrix getAdjugate(const Matrix &m);
